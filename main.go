@@ -18,7 +18,7 @@ func main() {
 		log.Fatal(err)
 	}
 
-	// init rooms
+	// init rooms - useing random placeing
 	rooms := genRooms()
 
 	running := true
@@ -29,7 +29,7 @@ func main() {
 
 		// draw rooms
 		for _, room := range rooms {
-			drawRect(room.xPos, room.yPos, room.width, room.height, screen)
+			drawRect(room.xPos, room.yPos, room.Width, room.Height, screen)
 		}
 
 		screen.Show()
